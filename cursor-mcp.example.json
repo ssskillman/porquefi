@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "porquefi": {
+      "command": "/Users/shawn.skillman/github/porquefi/.venv-mcp/bin/python",
+      "args": ["/Users/shawn.skillman/github/porquefi/mcp_server.py"],
+      "env": {"PORQUEFI_PORT": "8765"}
+    }
+  }
+}

@@ -1,0 +1,31 @@
+# Private household configuration
+devices.json
+home-devices.json
+home_devices.json
+config.local.json
+.env
+.env.*
+!.env.example
+*.pre-v3
+*.backup*
+*token*.json
+*secret*.json
+
+# Databases and runtime data
+*.sqlite*
+*.db
+*.db-*
+*.log
+artwork-cache/
+cache/
+data/
+backups/
+
+# Release archives
+*.zip
+
+# Python and macOS
+__pycache__/
+*.pyc
+.venv*/
+.DS_Store
